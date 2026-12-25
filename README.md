@@ -22,7 +22,7 @@ I am interested in building and making my own game after finishing university.
 - CRAAP Framework (evaluating source credibility)
 - KWHL Framework (structured inquiry & self-directed learning)
 - Academic citation styles: APA 7th Edition and IEEE
-- Artificial Intelligence & Ethics:
+- Artificial Intelligence & Ethics
 - Fundamentals of how AI works
 - RCTFC Prompt Engineering Framework
 - AI Ethics Principles
